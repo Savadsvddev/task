@@ -1,0 +1,44 @@
+.heading{
+    color: black;
+    display:flex;
+    justify-content:center;
+    align-items:center
+}
+.text{
+    background-color: white;
+    border: 1px solid ;
+    color: black;
+    width: 200px;
+    height: 20px;
+    padding-left: 10px;
+}
+.button{
+    background-color:green;
+    color:white;
+   padding: 5px;
+    height:30px;
+    font-size:small;
+    display:flex;
+   margin-left:5px;
+    align-items:center
+    
+}
+.editButton{
+     background-color:red;
+    color:white;
+    width:50px;
+    height:30px;
+    font-size:small;
+    display:flex;
+   margin-left:5px;
+    align-items:center
+}
+.addElement{
+    display:flex
+}
+.tasks{
+    width: fit-content;
+    height: 30px;
+    margin-top: 10px;
+    color: black;
+}

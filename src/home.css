@@ -1,0 +1,8 @@
+.list{
+    /* margin-top: 10px; */
+margin-left: 10px;
+}
+.header{
+    display: flex ;
+    align-items: center;
+}
